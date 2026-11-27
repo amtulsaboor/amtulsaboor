@@ -4,10 +4,6 @@
 DevOps Engineer | AWS Cloud Engineer 
 </h3>
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/aff07bd7-df70-4e51-8fa1-1c270dd2b255" width="180" alt="redcoat" />
-
-</p>
 
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=DevOps+Engineer;AWS+Cloud+Engineer;Docker+%7C+Kubernetes+%7C+Terraform;CI%2FCD+Automation+Specialist;Linux+Administrator;Cloud+Native+Technology+Enthusiast" />
